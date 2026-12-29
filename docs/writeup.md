@@ -57,7 +57,7 @@ The corrected key is multiplied by a random Toeplitz matrix of zeros and ones. T
 Eve's partial knowledge of the input tells her almost nothing about it. For a 3.5-million-bit key the
 direct method needs about 2 x 10^12 steps, so the product is computed as a polynomial multiplication with
 a number theoretic transform. This is the same idea that ML-KEM uses at 256 coefficients. Here it runs at
-8 million, modulo 2^64 - 2^32 + 1.
+4 million, modulo 2^64 - 2^32 + 1.
 
 ## The attack that works
 
