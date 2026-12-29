@@ -1,0 +1,487 @@
+{
+ "runs": [
+  {
+   "status": "key",
+   "backend": "cpu, 4 threads",
+   "km": 0,
+   "pulses": 400000000,
+   "eve": "none",
+   "eve_fraction": 1,
+   "mu": [
+    0.5805,
+    0.1577
+   ],
+   "p_signal": 0.7708,
+   "p_key_basis": 0.8891,
+   "sifted": 28968250,
+   "qber_key": 0.01002,
+   "qber_test": 0.00975,
+   "single_photon_bound": 15996039,
+   "single_photon_true": 17794843,
+   "phase_error_bound": 0.04468,
+   "phase_error_true": 0.00968,
+   "frames": 443,
+   "failed_frames": 1,
+   "layers": 15,
+   "leak": 3417876,
+   "ec_efficiency": 1.458,
+   "eve_knows_sifted": 0,
+   "supported_bits": 8365488,
+   "planned_bits": 7364263,
+   "key_bits": 7364263,
+   "bits_per_pulse": 0.018411,
+   "seconds": {
+    "simulate": 5.157,
+    "correct": 3.99,
+    "amplify": 22.255
+   }
+  },
+  {
+   "status": "key",
+   "backend": "cpu, 4 threads",
+   "km": 15,
+   "pulses": 400000000,
+   "eve": "none",
+   "eve_fraction": 1,
+   "mu": [
+    0.5527,
+    0.1637
+   ],
+   "p_signal": 0.7287,
+   "p_key_basis": 0.8699,
+   "sifted": 13226135,
+   "qber_key": 0.01003,
+   "qber_test": 0.00976,
+   "single_photon_bound": 7238195,
+   "single_photon_true": 8178392,
+   "phase_error_bound": 0.05053,
+   "phase_error_true": 0.00965,
+   "frames": 202,
+   "failed_frames": 0,
+   "layers": 15,
+   "leak": 1557946,
+   "ec_efficiency": 1.454,
+   "eve_knows_sifted": 0,
+   "supported_bits": 3590737,
+   "planned_bits": 3068450,
+   "key_bits": 3068450,
+   "bits_per_pulse": 0.0076711,
+   "seconds": {
+    "simulate": 4.774,
+    "correct": 1.702,
+    "amplify": 4.514
+   }
+  },
+  {
+   "status": "key",
+   "backend": "cpu, 4 threads",
+   "km": 30,
+   "pulses": 400000000,
+   "eve": "none",
+   "eve_fraction": 1,
+   "mu": [
+    0.5355,
+    0.1723
+   ],
+   "p_signal": 0.679,
+   "p_key_basis": 0.8478,
+   "sifted": 5979587,
+   "qber_key": 0.01002,
+   "qber_test": 0.0102,
+   "single_photon_bound": 3259441,
+   "single_photon_true": 3747846,
+   "phase_error_bound": 0.05773,
+   "phase_error_true": 0.01024,
+   "frames": 92,
+   "failed_frames": 0,
+   "layers": 15,
+   "leak": 709626,
+   "ec_efficiency": 1.466,
+   "eve_knows_sifted": 0,
+   "supported_bits": 1511902,
+   "planned_bits": 1290479,
+   "key_bits": 1290479,
+   "bits_per_pulse": 0.0032262,
+   "seconds": {
+    "simulate": 4.5,
+    "correct": 0.78,
+    "amplify": 2.217
+   }
+  },
+  {
+   "status": "key",
+   "backend": "cpu, 4 threads",
+   "km": 45,
+   "pulses": 400000000,
+   "eve": "none",
+   "eve_fraction": 1,
+   "mu": [
+    0.5246,
+    0.1807
+   ],
+   "p_signal": 0.6215,
+   "p_key_basis": 0.8213,
+   "sifted": 2665357,
+   "qber_key": 0.00996,
+   "qber_test": 0.01044,
+   "single_photon_bound": 1450904,
+   "single_photon_true": 1698614,
+   "phase_error_bound": 0.06572,
+   "phase_error_true": 0.0105,
+   "frames": 41,
+   "failed_frames": 0,
+   "layers": 15,
+   "leak": 316314,
+   "ec_efficiency": 1.474,
+   "eve_knows_sifted": 0,
+   "supported_bits": 626984,
+   "planned_bits": 512112,
+   "key_bits": 512112,
+   "bits_per_pulse": 0.0012803,
+   "seconds": {
+    "simulate": 4.043,
+    "correct": 0.313,
+    "amplify": 1.025
+   }
+  },
+  {
+   "status": "key",
+   "backend": "cpu, 4 threads",
+   "km": 60,
+   "pulses": 400000000,
+   "eve": "none",
+   "eve_fraction": 1,
+   "mu": [
+    0.5182,
+    0.1866
+   ],
+   "p_signal": 0.5572,
+   "p_key_basis": 0.7893,
+   "sifted": 1164378,
+   "qber_key": 0.00997,
+   "qber_test": 0.01078,
+   "single_photon_bound": 631343,
+   "single_photon_true": 755741,
+   "phase_error_bound": 0.07607,
+   "phase_error_true": 0.01082,
+   "frames": 18,
+   "failed_frames": 0,
+   "layers": 16,
+   "leak": 148154,
+   "ec_efficiency": 1.579,
+   "eve_knows_sifted": 0,
+   "supported_bits": 237932,
+   "planned_bits": 156095,
+   "key_bits": 156095,
+   "bits_per_pulse": 0.00039024,
+   "seconds": {
+    "simulate": 4.21,
+    "correct": 0.164,
+    "amplify": 0.505
+   }
+  }
+ ],
+ "curve": [
+  {
+   "km": 0,
+   "pulses": 400000000,
+   "planned_bits": 7364263
+  },
+  {
+   "km": 3,
+   "pulses": 400000000,
+   "planned_bits": 6185831
+  },
+  {
+   "km": 6,
+   "pulses": 400000000,
+   "planned_bits": 5203337
+  },
+  {
+   "km": 9,
+   "pulses": 400000000,
+   "planned_bits": 4382826
+  },
+  {
+   "km": 12,
+   "pulses": 400000000,
+   "planned_bits": 3697630
+  },
+  {
+   "km": 15,
+   "pulses": 400000000,
+   "planned_bits": 3068450
+  },
+  {
+   "km": 18,
+   "pulses": 400000000,
+   "planned_bits": 2594537
+  },
+  {
+   "km": 21,
+   "pulses": 400000000,
+   "planned_bits": 2205123
+  },
+  {
+   "km": 24,
+   "pulses": 400000000,
+   "planned_bits": 1824947
+  },
+  {
+   "km": 27,
+   "pulses": 400000000,
+   "planned_bits": 1497260
+  },
+  {
+   "km": 30,
+   "pulses": 400000000,
+   "planned_bits": 1290479
+  },
+  {
+   "km": 33,
+   "pulses": 400000000,
+   "planned_bits": 1062836
+  },
+  {
+   "km": 36,
+   "pulses": 400000000,
+   "planned_bits": 863274
+  },
+  {
+   "km": 39,
+   "pulses": 400000000,
+   "planned_bits": 699558
+  },
+  {
+   "km": 42,
+   "pulses": 400000000,
+   "planned_bits": 630568
+  },
+  {
+   "km": 45,
+   "pulses": 400000000,
+   "planned_bits": 512112
+  },
+  {
+   "km": 48,
+   "pulses": 400000000,
+   "planned_bits": 412640
+  },
+  {
+   "km": 51,
+   "pulses": 400000000,
+   "planned_bits": 328154
+  },
+  {
+   "km": 54,
+   "pulses": 400000000,
+   "planned_bits": 263010
+  },
+  {
+   "km": 57,
+   "pulses": 400000000,
+   "planned_bits": 198737
+  },
+  {
+   "km": 60,
+   "pulses": 400000000,
+   "planned_bits": 156095
+  },
+  {
+   "km": 63,
+   "pulses": 400000000,
+   "planned_bits": 109759
+  },
+  {
+   "km": 66,
+   "pulses": 400000000,
+   "planned_bits": 81123
+  },
+  {
+   "km": 69,
+   "pulses": 400000000,
+   "planned_bits": 53167
+  },
+  {
+   "km": 72,
+   "pulses": 400000000,
+   "planned_bits": 24629
+  },
+  {
+   "km": 75,
+   "pulses": 400000000,
+   "planned_bits": 9820
+  },
+  {
+   "km": 78,
+   "pulses": 400000000,
+   "planned_bits": 0
+  },
+  {
+   "km": 81,
+   "pulses": 400000000,
+   "planned_bits": 0
+  },
+  {
+   "km": 84,
+   "pulses": 400000000,
+   "planned_bits": 0
+  },
+  {
+   "km": 87,
+   "pulses": 400000000,
+   "planned_bits": 0
+  },
+  {
+   "km": 90,
+   "pulses": 400000000,
+   "planned_bits": 0
+  }
+ ],
+ "attacks": [
+  {
+   "status": "abort: Eve may know too much",
+   "backend": "cpu, 4 threads",
+   "km": 30,
+   "pulses": 400000000,
+   "eve": "intercept",
+   "eve_fraction": 0.1,
+   "mu": [
+    0.5355,
+    0.1723
+   ],
+   "p_signal": 0.679,
+   "p_key_basis": 0.8478,
+   "sifted": 5979587,
+   "qber_key": 0.03441,
+   "qber_test": 0.03515,
+   "single_photon_bound": 2966236,
+   "single_photon_true": 3747846,
+   "phase_error_bound": 0.15774,
+   "phase_error_true": 0.03567,
+   "frames": 92,
+   "failed_frames": 1,
+   "layers": 35,
+   "leak": 1667517,
+   "ec_efficiency": 1.291,
+   "eve_knows_sifted": 299991,
+   "supported_bits": 0,
+   "planned_bits": 1290479,
+   "key_bits": 0,
+   "bits_per_pulse": 0.0,
+   "seconds": {
+    "simulate": 5.676,
+    "correct": 1.347,
+    "amplify": 0.0
+   }
+  },
+  {
+   "status": "too many errors to correct",
+   "backend": "cpu, 4 threads",
+   "km": 30,
+   "pulses": 400000000,
+   "eve": "intercept",
+   "eve_fraction": 1,
+   "mu": [
+    0.5355,
+    0.1723
+   ],
+   "p_signal": 0.679,
+   "p_key_basis": 0.8478,
+   "sifted": 5979587,
+   "qber_key": 0.0,
+   "qber_test": 0.25577,
+   "single_photon_bound": 0,
+   "single_photon_true": 3747846,
+   "phase_error_bound": 0.0,
+   "phase_error_true": 0.25567,
+   "frames": 0,
+   "failed_frames": 0,
+   "layers": 0,
+   "leak": 0,
+   "ec_efficiency": 0.0,
+   "eve_knows_sifted": 2992858,
+   "supported_bits": 0,
+   "planned_bits": 1290479,
+   "key_bits": 0,
+   "bits_per_pulse": 0.0,
+   "seconds": {
+    "simulate": 6.009,
+    "correct": 0.0,
+    "amplify": 0.0
+   }
+  },
+  {
+   "status": "abort: Eve may know too much",
+   "backend": "cpu, 4 threads",
+   "km": 30,
+   "pulses": 400000000,
+   "eve": "split",
+   "eve_fraction": 1,
+   "mu": [
+    0.5355,
+    0.1723
+   ],
+   "p_signal": 0.679,
+   "p_key_basis": 0.8478,
+   "sifted": 5573616,
+   "qber_key": 0.01004,
+   "qber_test": 0.00966,
+   "single_photon_bound": 41457,
+   "single_photon_true": 771856,
+   "phase_error_bound": 0.5,
+   "phase_error_true": 0.00923,
+   "frames": 86,
+   "failed_frames": 1,
+   "layers": 15,
+   "leak": 666410,
+   "ec_efficiency": 1.475,
+   "eve_knows_sifted": 4801647,
+   "supported_bits": 0,
+   "planned_bits": 1290479,
+   "key_bits": 0,
+   "bits_per_pulse": 0.0,
+   "seconds": {
+    "simulate": 4.684,
+    "correct": 0.821,
+    "amplify": 0.0
+   }
+  },
+  {
+   "status": "key",
+   "backend": "cpu, 4 threads",
+   "km": 30,
+   "pulses": 400000000,
+   "eve": "blind",
+   "eve_fraction": 1,
+   "mu": [
+    0.5355,
+    0.1723
+   ],
+   "p_signal": 0.679,
+   "p_key_basis": 0.8478,
+   "sifted": 5974372,
+   "qber_key": 0.01002,
+   "qber_test": 0.01005,
+   "single_photon_bound": 3268799,
+   "single_photon_true": 3744014,
+   "phase_error_bound": 0.05659,
+   "phase_error_true": 0.01003,
+   "frames": 92,
+   "failed_frames": 1,
+   "layers": 15,
+   "leak": 720222,
+   "ec_efficiency": 1.49,
+   "eve_knows_sifted": 5974372,
+   "supported_bits": 1522830,
+   "planned_bits": 1290479,
+   "key_bits": 1290479,
+   "bits_per_pulse": 0.0032262,
+   "seconds": {
+    "simulate": 4.718,
+    "correct": 0.908,
+    "amplify": 2.064
+   }
+  }
+ ]
+}
