@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Builds everything, checks that the GPU reproduces the CPU bit for bit, times both and draws the figure.
-# Usage: tools/run_gpu.sh [pulses per session, default 4e9]
+# Usage: tools/run_gpu.sh [pulses per session, default 1e9]
+# The default needs about 3.3 GB of free GPU memory. Much above 1e9 the shortest links exceed the 2^27 transform limit.
 # If nvcc is missing, the CUDA 13 compiler is downloaded into .tools; it needs driver 580 or newer.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-pulses=${1:-4e9}
+pulses=${1:-1e9}
 out="results/$(date +%Y%m%d_%H%M)"
 tools=$PWD/.tools
 nvidia-smi >/dev/null || { echo "nvidia-smi failed: no NVIDIA GPU is visible here"; exit 1; }
