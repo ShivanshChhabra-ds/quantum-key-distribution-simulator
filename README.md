@@ -31,29 +31,26 @@ all, because it breaks an assumption the proof depends on. [docs/writeup.md](doc
 
 ## Build and run
 
-You need a C++17 compiler on Linux or WSL2.
+You need a C++17 compiler and CMake 3.20 on Linux or WSL2.
 
 ```bash
-g++ -std=c++17 -O3 -march=native -Iinclude -Isrc \
-    src/{ldpc,link,keyrate,hashing,cpu_backend,pipeline,main}.cpp -pthread -o qkdlink
-./qkdlink --km 30 --pulses 4e8
-./qkdlink --km 30 --pulses 4e8 --eve split      # or intercept, blind
+cmake -B build && cmake --build build -j && ctest --test-dir build --output-on-failure
+build/qkdlink --km 30 --pulses 4e8
+build/qkdlink --km 30 --pulses 4e8 --eve split      # or intercept, blind
 ```
 
-With the CUDA toolkit installed, add the GPU version and pass `--backend gpu`:
+If CMake finds a CUDA compiler it adds the GPU version, which you select with `--backend gpu`. On a
+machine with an NVIDIA GPU, `tools/run_gpu.sh` does the lot: it fetches the compiler if needed, runs the
+tests, times CPU against GPU and redraws the figure.
 
-```bash
-nvcc -std=c++17 -O3 -DQKD_WITH_CUDA -Iinclude -Isrc \
-    src/{ldpc,link,keyrate,hashing,cpu_backend,pipeline,main}.cpp src/gpu_backend.cu -o qkdlink
-```
+## What has been checked
 
-`tools/sweep.py` makes the table and figure above. It needs matplotlib.
-
-## Status
-
-| | |
+| Check | Result |
 |---|---|
-| CPU version | runs, and gave the results above |
-| GPU version | compiles, **not run on a GPU yet** |
-| Automated tests | **not written yet** |
-| Key-length formula checked against the authors' own program | **not done yet** |
+| Key length against the [authors' own program](https://github.com/JeromeWiesemann/Quantum-key-distribution-secure-key-rate-simulation-1-decoy-BB84), 240 settings (164 give a key) | agree to 1 part in a million |
+| Click counts and key-basis errors against theory, 4 sessions | within 5 standard deviations (errors get an extra 5% for double clicks, which the formula ignores) |
+| Bounds on what Eve knows against what really happened, 4 sessions | bounds hold |
+| Eve measuring every pulse, splitting pulses, or blinding the detectors | first two stopped, blinding goes unnoticed as expected |
+| Fast privacy amplification against the direct definition | identical |
+| Error correction at 0.3% to 10% errors, 24 frames each | all corrected |
+| GPU against CPU, bit for bit | compiles, **not run on a GPU yet** |
