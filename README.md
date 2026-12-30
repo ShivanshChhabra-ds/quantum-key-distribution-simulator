@@ -53,4 +53,20 @@ tests, times CPU against GPU and redraws the figure.
 | Eve measuring every pulse, splitting pulses, or blinding the detectors | first two stopped, blinding goes unnoticed as expected |
 | Fast privacy amplification against the direct definition | identical |
 | Error correction at 0.3% to 10% errors, 24 frames each | all corrected |
-| GPU against CPU, bit for bit | compiles, **not run on a GPU yet** |
+| GPU against CPU on an RTX 4050 Laptop GPU: 4 whole sessions, one per eavesdropper setting, and 4 sizes of privacy amplification | identical, bit for bit |
+
+## Speed
+
+One session of 400 million pulses over 30 km, on the same laptop. Both runs produce the same 1,290,479-bit
+key.
+
+| Step | Core i5-13420H, 12 threads | RTX 4050 Laptop GPU |
+|---|---|---|
+| Simulate the link | 2.60 s | 0.46 s |
+| Correct errors | 0.52 s | 0.028 s |
+| Privacy amplification | 0.92 s | 0.030 s |
+| Total | 4.04 s | 0.52 s |
+
+Each time is a single run. The CPU version is portable C++ with no hand-written vector code, so a tuned
+one would narrow the gap. A sweep with 1 billion pulses per session is in
+[docs/rtx4050](docs/rtx4050/table.md).

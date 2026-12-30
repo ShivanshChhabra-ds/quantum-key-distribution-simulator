@@ -1,0 +1,7 @@
+{"status":"key","backend":"cpu, 12 threads","km":30,"pulses":400000000,"eve":"none","eve_fraction":1,
+ "mu":[0.5355,0.1723],"p_signal":0.6790,"p_key_basis":0.8478,
+ "sifted":5979587,"qber_key":0.01002,"qber_test":0.01020,
+ "single_photon_bound":3259441,"single_photon_true":3747846,"phase_error_bound":0.05773,"phase_error_true":0.01024,
+ "frames":92,"failed_frames":0,"layers":15,"leak":709626,"ec_efficiency":1.466,
+ "eve_knows_sifted":0,"supported_bits":1511902,"planned_bits":1290479,"key_bits":1290479,"bits_per_pulse":3.2262e-03,
+ "seconds":{"simulate":2.602,"correct":0.515,"amplify":0.921}}

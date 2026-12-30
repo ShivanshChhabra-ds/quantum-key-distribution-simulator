@@ -1,0 +1,8 @@
+ok      whole session, eavesdropper 0: key
+ok      whole session, eavesdropper 1: abort: Eve may know too much
+ok      whole session, eavesdropper 2: abort: Eve may know too much
+ok      whole session, eavesdropper 3: key
+ok      privacy amplification 9 to 8
+ok      privacy amplification 5000 to 1200
+ok      privacy amplification 70000 to 70000
+ok      privacy amplification 3000000 to 1000000
