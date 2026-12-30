@@ -1,4 +1,4 @@
-# qkd-link
+# Quantum key distribution simulator
 
 A simulator for quantum key distribution that goes all the way from single photons to a finished secret
 key. It sends weak laser pulses down a lossy fibre, detects them with noisy detectors, corrects the
